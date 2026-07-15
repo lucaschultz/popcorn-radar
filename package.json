@@ -1,0 +1,34 @@
+{
+  "name": "astro-boilerplate",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "astro": "astro",
+    "build": "astro build",
+    "check": "pnpm typecheck && pnpm lint && pnpm knip && pnpm spellcheck && pnpm format:check",
+    "check:fix": "pnpm typecheck && pnpm lint:fix && pnpm knip && pnpm spellcheck && pnpm format",
+    "dev": "astro dev",
+    "format": "biome check --write --formatter-enabled=true --assist-enabled=true --linter-enabled=false",
+    "format:check": "biome check --formatter-enabled=true --assist-enabled=true --linter-enabled=false",
+    "knip": "knip",
+    "lint": "biome check --formatter-enabled=false --assist-enabled=false --linter-enabled=true",
+    "lint:fix": "biome check --write --formatter-enabled=false --assist-enabled=false --linter-enabled=true",
+    "preview": "astro preview",
+    "spellcheck": "cspell \"**\"",
+    "typecheck": "astro check"
+  },
+  "dependencies": {
+    "astro": "^6.4.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.9",
+    "@biomejs/biome": "2.5.0",
+    "@total-typescript/ts-reset": "^0.6.1",
+    "cspell": "^10.0.1",
+    "knip": "^6.16.1",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
